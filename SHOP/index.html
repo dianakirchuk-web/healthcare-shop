@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HealthCare Shop</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f7fa;
+}
+
+header{
+background:#1976d2;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#1565c0;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.gallery{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.gallery img{
+width:300px;
+border-radius:10px;
+}
+
+button{
+background:#1976d2;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#0d47a1;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:15px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+footer{
+background:#1565c0;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>HealthCare Shop</h1>
+
+<p>Тонометри та медична техніка</p>
+
+</header>
+
+<nav>
+
+<a href="#product">Товар</a>
+
+<a href="#gallery">Фото</a>
+
+<a href="#video">Відео</a>
+
+<a href="#reviews">Відгуки</a>
+
+<a href="#order">Замовлення</a>
+
+<a href="#contacts">Контакти</a>
+
+</nav>
+
+<div class="container">
+
+<div id="product" class="card">
+
+<h2>Тонометр PARAMED Flagman</h2>
+
+<p>
+
+Автоматичний тонометр з голосовим супроводом,
+Type-C та великим дисплеєм.
+
+</p>
+
+<ul>
+
+<li>Голосовий супровід</li>
+
+<li>USB Type-C</li>
+
+<li>Індикатор аритмії</li>
+
+<li>Пам’ять вимірювань</li>
+
+<li>Точне вимірювання</li>
+
+</ul>
+
+<h3>Ціна: 1599 грн</h3>
+
+<button onclick="buyProduct()">
+
+Купити
+
+</button>
+
+</div>
+
+<div id="gallery" class="card">
+
+<h2>Фото товару</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpg">
+
+<img src="photo2.jpg">
+
+<img src="photo3.jpg">
+
+</div>
+
+</div>
+
+<div id="video" class="card">
+
+<h2>Відео огляд</h2>
+
+<video width="100%" controls>
+
+<source src="video.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<div id="reviews" class="card">
+
+<h2>Відгуки</h2>
+
+<p>⭐ Дуже точний та якісний.</p>
+
+<p>⭐ Простий у використанні.</p>
+
+<p>⭐ Великий екран і голосові підказки.</p>
+
+</div>
+
+<div id="order" class="card">
+
+<h2>Оформлення замовлення</h2>
+
+<form>
+
+<label>Ім’я</label>
+
+<input type="text" placeholder="Ваше ім’я">
+
+<label>Телефон</label>
+
+<input type="text" placeholder="Ваш номер">
+
+<label>Адреса</label>
+
+<textarea placeholder="Адреса доставки"></textarea>
+
+<button type="button" onclick="sendOrder()">
+
+Замовити
+
+</button>
+
+</form>
+
+</div>
+
+<div id="contacts" class="card">
+
+<h2>Контакти</h2>
+
+<p>📞 +380 99 123 45 67</p>
+
+<p>📧 healthcare@gmail.com</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 HealthCare Shop
+
+</footer>
+
+<script>
+
+function buyProduct(){
+
+alert('Товар додано в кошик!');
+
+}
+
+function sendOrder(){
+
+alert('Замовлення оформлено!');
+
+}
+
+</script>
+
+</body>
+
+</html>
